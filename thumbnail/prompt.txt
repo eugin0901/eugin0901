@@ -1,0 +1,10 @@
+Vertical 9:16 Korean Instagram story ad thumbnail, photorealistic, bright minimalist cozy room with soft warm lamp light in the background, a beige sofa and a few stacked design books on the left.
+A young Korean man in his twenties with neat black two-block hair, wearing a black henley shirt, sits at the center behind a silver laptop, looking at the camera, one hand gesturing explanatorily. (Original person, not any specific real individual.)
+Keep ALL text inside the central 80% width of the image.
+TOP: two lines of very bold heavy Korean title text, italic slanted, white with dark drop shadow; the first line in yellow gradient:
+Line 1 (yellow): "인스타 운영부터 수익까지"
+Line 2 (white): "클로드가 통째로 한다고?"
+MIDDLE (over the chest): one line of bold white italic Korean subtitle with black outline: "수익화할 사람들을 위해서"
+Below that, a large glossy 3D camera app icon with purple-pink-orange gradient (generic rounded-square camera icon).
+BOTTOM: a white rounded pill button with a blue chain-link icon on the left and a small notepad-and-pencil emoji on the right, containing dark Korean text: "지금 바로 등록하세요"
+Render every Korean character exactly as written, crisp and legible. No other text, no phone UI, no watermark.
