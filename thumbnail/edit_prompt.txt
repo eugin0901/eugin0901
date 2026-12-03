@@ -1,0 +1,4 @@
+Edit only the transparent masked areas, keep everything else identical.
+Area 1 (stacked books on the sofa, left): replace with the same stack of hardcover design books but with plain, unbranded spines in muted beige, grey and charcoal, with no text or logos at all.
+Area 2 (app icon in the center, in front of the laptop): replace with a glossy 3D rounded-square app-style icon with a purple-to-pink-to-orange gradient, containing a simple white upward-trending line chart arrow (growth symbol). It must not resemble any real company's logo, especially not a camera icon. No text.
+Match the original lighting, perspective and photo style.
