@@ -1,2 +1,6 @@
 node_modules/
 out/
+*.raw.wav
+# creator's own screen recordings may contain private info: keep them out of git
+public/*/footage/*
+!public/*/footage/.gitkeep
