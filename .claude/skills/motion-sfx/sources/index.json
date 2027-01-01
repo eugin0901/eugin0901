@@ -1,0 +1,63 @@
+{
+  "4-metal-dingsrings": {
+    "author": "starninjas",
+    "url": "https://opengameart.org/content/4-metal-dingsrings",
+    "license": "CC0-1.0",
+    "sha256": "2da62025a7eb90c91a62f68b6b25a7c54e632ccb82bca9446f6eda7110a6ebe2"
+  },
+  "50-rpg-sound-effects": {
+    "author": "kenney",
+    "url": "https://opengameart.org/content/50-rpg-sound-effects",
+    "license": "CC0-1.0",
+    "sha256": "3ae398ad63e293f9c450bda22d5d81c3af69c74df66fc1400f33c012c0bbc231"
+  },
+  "51-ui-sound-effects-buttons-switches-and-clicks": {
+    "author": "kenney",
+    "url": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+    "license": "CC0-1.0",
+    "sha256": "66026b9e39859b85964dbb3ee7a2d1fc46a6a406bb3e97c8b0defee0e25fb369"
+  },
+  "54-casino-sound-effects-cards-dice-chips": {
+    "author": "kenney",
+    "url": "https://opengameart.org/content/54-casino-sound-effects-cards-dice-chips",
+    "license": "CC0-1.0",
+    "sha256": "f36250766ac5bc378c13708ddf12a23a8e54a3251f8d482c7536e51b5dbafa18"
+  },
+  "interface-sounds": {
+    "author": "kenney",
+    "url": "https://opengameart.org/content/interface-sounds",
+    "license": "CC0-1.0",
+    "sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232"
+  },
+  "sci-fi-sounds": {
+    "author": "kenney",
+    "url": "https://opengameart.org/content/sci-fi-sounds",
+    "license": "CC0-1.0",
+    "sha256": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04"
+  },
+  "swishes-sound-pack": {
+    "author": "artisticdude",
+    "url": "https://opengameart.org/content/swishes-sound-pack",
+    "license": "CC0-1.0",
+    "sha256": "7980215241b739a787dcf26f660ce510bb237900968789395a86911619795693"
+  },
+  "wind-hit-time-morph": {
+    "author": "qubodup",
+    "url": "https://opengameart.org/content/wind-hit-time-morph",
+    "license": "CC0-1.0",
+    "sha256": "8ed235b84ed19a5a72c47771e33d347406e67750b2a6ba72a2f558e64cc6205e"
+  },
+  "air-whoosh": {
+    "author": "pyranostudios",
+    "url": "https://opengameart.org/content/air-whoosh",
+    "license": "CC0-1.0",
+    "sha256": "d3fbff5bb78b289af16b2dfa29083f07ef83b0cbaff4514c48dfda16d082b468"
+  },
+  "minimal-ui": {
+    "author": "DesignDean",
+    "url": "https://freesound.org/people/DesignDean/sounds/538236/",
+    "license": "CC0-1.0",
+    "sha256": "5f4cc8d44c5166bacb94469582f0c635fe8e7109ce8db91b4f0c7239d912b226",
+    "note": "HQ MP3 preview cut at silences; not lossless original."
+  }
+}

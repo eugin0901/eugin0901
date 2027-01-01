@@ -1,0 +1,7 @@
+{
+  "cues": [
+    {"id":"166-click-001","event_seconds":1.2,"gain_db":-8,"reason":"Button contact"},
+    {"id":"375-lift-1","event_seconds":3.0,"align":"end","gain_db":-10,"reason":"Brief anticipation into hero cut"},
+    {"id":"391-cut-55hz","event_seconds":3.0,"gain_db":-5,"reason":"Hero contact, check against the song's bass"}
+  ]
+}
